@@ -28,7 +28,7 @@ export default function App() {
   const submit = (e: React.FormEvent) => { e.preventDefault(); setSent(true); };
   return <>
     <div className="topline"><span>RAMAN SPORTS ACADEMY TRUST</span><div><a href="tel:8884783422"><Phone size={13}/> 8884783422</a><a href="mailto:ramansportsacademy@gmail.com"><Mail size={13}/> ramansportsacademy@gmail.com</a></div></div>
-    <header className="header"><a className="brand" href="#home"><img src="/assets/logo-rsa.webp" alt="Raman Sports Academy logo"/><span> BASKETBALL <small>ACADEMY</small></span></a><button className="mobile-menu" onClick={() => setMenu(!menu)} aria-label="Toggle navigation">{menu ? <X/> : <Menu/>}</button><nav className={menu ? 'nav open' : 'nav'}>{nav.map(([label, href]) => <a key={label} href={href} onClick={() => setMenu(false)}>{label}</a>)}<a className="parent" href="https://app.ramansportsacademy.com/" target="_blank" rel="noreferrer">Parent Portal <ExternalLink size={13}/></a></nav></header>
+    <header className="header"><a className="brand" href="#home"><img src="/assets/logo-rsa.webp" alt="Raman Sports Academy logo"/><span className="brand-name">RAMAN BASKETBALL<br/>ACADEMY TRUST</span></a><button className="mobile-menu" onClick={() => setMenu(!menu)} aria-label="Toggle navigation">{menu ? <X/> : <Menu/>}</button><nav className={menu ? 'nav open' : 'nav'}>{nav.map(([label, href]) => <a key={label} href={href} onClick={() => setMenu(false)}>{label}</a>)}<a className="parent" href="https://app.ramansportsacademy.com/" target="_blank" rel="noreferrer">Parent Portal <ExternalLink size={13}/></a></nav></header>
     <main>
       <section className="hero" id="home"><div className="court-scene" aria-hidden="true">
         <div className="court-ambient court-ambient-one"/>
